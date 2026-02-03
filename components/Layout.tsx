@@ -23,7 +23,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
               <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300" />
               <Zap className="w-5 h-5 fill-current relative z-10" />
             </div>
-            <span className="font-bold text-2xl tracking-tighter text-white group-hover:text-primary-glow transition-colors">Vortex</span>
+            <span className="font-bold text-2xl tracking-tighter text-white group-hover:text-primary-glow transition-colors">CyDownloader</span>
           </Link>
           
           <nav className="hidden md:flex items-center gap-8">
@@ -58,7 +58,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
             </div>
           </div>
           <p className="text-center md:text-left text-xs text-text-muted/40">
-            © 2026 Vortex Tools. Use responsibly.
+            © 2026 CyDownloader Tools. Use responsibly.
           </p>
         </div>
       </footer>

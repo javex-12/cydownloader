@@ -1,20 +1,53 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🌪️ CyDownloader
 
-# Run and deploy your AI Studio app
+**CyDownloader** is a high-performance, universal media downloader built with React 19, Vite, and Tailwind CSS. It allows users to extract video and audio content from 100+ social media platforms including YouTube, TikTok, X (Twitter), Instagram, and more.
 
-This contains everything you need to run your app locally.
+## ✨ Features
 
-View your app in AI Studio: https://ai.studio/apps/drive/10-toUIi6_UnWis5gyWybD6vlak8pmoQQ
+- **Universal Support:** Download from YouTube, TikTok (No Watermark), Instagram, X, Facebook, and 100+ other sites.
+- **High Quality:** Supports up to 4K resolution extraction (where available).
+- **Ad-Free Experience:** No popups, no redirects, just your media.
+- **Cyberpunk UI:** Modern, responsive, glassmorphic design.
+- **Fast Extraction:** Multi-server redundancy for maximum uptime and speed.
 
-## Run Locally
+## 🛠️ Technology Stack
 
-**Prerequisites:**  Node.js
+- **Frontend:** React 19, TypeScript
+- **Styling:** Tailwind CSS (Custom Cyberpunk Theme)
+- **Icons:** Lucide React
+- **Build Tool:** Vite
+- **API Engine:** Cobalt Universal Engine
 
+## 🚀 Getting Started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Prerequisites
+
+- Node.js (v18 or higher)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/javex-12/cydownloader.git
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+## 📜 Usage
+
+1. Copy the link of the video you want to download.
+2. Paste it into the CyDownloader input field.
+3. Click **Initialize Download**.
+4. Once processed, click **Save to Device**.
+
+---
+*Created by javex-12*

@@ -85,7 +85,7 @@ const Processing: React.FC = () => {
       <div className="space-y-3 z-10">
         <h2 className="text-2xl font-bold text-white tracking-tight">Extracting Stream...</h2>
         <p className="text-text-muted text-sm max-w-[250px] mx-auto">
-          Vortex is bypassing restrictions and preparing your file.
+          CyDownloader is bypassing restrictions and preparing your file.
         </p>
       </div>
 

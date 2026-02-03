@@ -113,7 +113,7 @@ export const analyzeUrl = async (url: string): Promise<AnalyzeResponse> => {
   };
 };
 
-export const getDevToken = () => "vortex_universal_bypass";
+export const getDevToken = () => "cydownloader_universal_bypass";
 
 export const generateDownloadLink = (token: string): string => {
     return ""; 
